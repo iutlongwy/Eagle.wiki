@@ -20,9 +20,9 @@ always check the Eagle library before encoding a new component.
 
 * **Check twice the datasheet of each components**:
 Don't make mistake, each components are different and they need sometimes other components around.
-It's really important too for the voltage and signals. Be careful.
+It's really important to check the voltage and signals. Be careful!
 
-* **Annotate everything**: 
+* **Annotate everything**: Place note and information on the schematics
 
 # Schematics
 
