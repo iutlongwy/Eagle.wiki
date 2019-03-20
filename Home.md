@@ -6,7 +6,7 @@ This is a simple tutorial to know how to use Eagle for simple SMD design
 
 To install Eagle, just follow this link: [Eagle installation](https://www.autodesk.com/products/eagle/blog/how-to-install-autodesk-eagle-on-windows-mac-and-linux/)
 
-# First Step
+# First Steps
 
 You need to know what is the order of design of a PCB (circuit board).
 If you don't follow this order, you will never be able to survive !
