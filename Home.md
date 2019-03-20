@@ -28,8 +28,12 @@ It's really important to check the voltage and signals. Be careful!
 
 # [Schematics](https://github.com/iutlongwy/Eagle/wiki/Schematics)
 Schematic diagram is often used to describe the design of equipment
-# PCB
+
+# [PCB](https://github.com/iutlongwy/Eagle/wiki/PCB)
+PCB (for Printed Circuit Board) is the result of your schematic, it's used to create your production files.
 
 # SMD Design
+Coming Soon !
 
 # Finishing
+Coming Soon !
