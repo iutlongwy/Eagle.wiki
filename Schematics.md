@@ -17,4 +17,36 @@ To access to the library, click on the "add part" logo then you have access to a
 
 ## External Library
 
-You can add 
+You can add other library by two ways
+
+### Available
+
+- open Library/open Library manager
+- go to tab "Available"
+- click on the library (ex: Adafruit)
+- click on Use , lower right
+- repeat for all libraries needed
+
+Now the new libraries are available in "Add part".
+
+### Manual installation
+
+- download your library
+- open Library/open Library manager
+- go to tab "In use"
+- click on "Browse..."
+- search your library downloaded
+- open it
+- repeat for all libraries needed
+
+Now the new libraries are available in "Add part".
+
+## Placement and connections
+
+- Keep you schematic as clear as possible.
+- Don't make long wire connection between components, use name on net for that.
+- use symbol for GND or Power
+- make group of components for function ( connectors, microcontroller, power supply...)
+- Always double check connection from datasheet
+
+
