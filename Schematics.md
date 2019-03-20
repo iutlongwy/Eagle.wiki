@@ -1,6 +1,4 @@
-# Schematics
-
-## Create your file
+# Create your file
 
 The first step is to create a project to store your files.
 In the control panel, go to File/new/project.
