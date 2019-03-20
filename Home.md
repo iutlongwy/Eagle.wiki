@@ -26,8 +26,8 @@ It's really important to check the voltage and signals. Be careful!
 
 
 
-# Schematics
-
+# [Schematics](https://github.com/iutlongwy/Eagle/wiki/Schematics)
+Schematic diagram is often used to describe the design of equipment
 # PCB
 
 # SMD Design
