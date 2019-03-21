@@ -22,6 +22,9 @@ You can add other library by two ways
 ### Available
 
 - open Library/open Library manager
+
+![open library](https://github.com/iutlongwy/Eagle/blob/master/docs/images/open%20library.png)
+
 - go to tab "Available"
 - click on the library (ex: Adafruit)
 - click on Use , lower right
