@@ -52,7 +52,7 @@ Now the new libraries are available in "Add part".
 
 - Keep you schematic as clear as possible.
 - Don't make long wire connection between components, use name on net for that.
-- use symbol for GND or Power
+- use symbol for GND or Power (go to library and search "SUPPLY")
 - make group of components for function ( connectors, microcontroller, power supply...)
 - Always double check connection from datasheet
 
