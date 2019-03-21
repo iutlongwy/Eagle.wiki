@@ -15,6 +15,10 @@ the components are necessary in order to be able to structure your schematic.
 
 To access to the library, click on the "add part" logo then you have access to all standard components.
 
+You can find basic components (Resistor, Capacitor, Inductor) under RCI in the library.
+
+You can choose 0805 for the footprint.
+
 ## External Library
 
 You can add other library by two ways
