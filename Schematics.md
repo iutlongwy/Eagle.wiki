@@ -56,4 +56,11 @@ Now the new libraries are available in "Add part".
 - make group of components for function ( connectors, microcontroller, power supply...)
 - Always double check connection from datasheet
 
+## Verification
+
+Add the end of the Schematic, you need to check the **ERC**.
+
+Click on the logo ERC at bottom left and you have a new window with all the errors on the schematic, check everything to have **zero error** at the end !
+https://github.com/iutlongwy/Eagle/blob/master/docs/images/ERC%20LOGO.jpg
+https://github.com/iutlongwy/Eagle/blob/master/docs/images/ERC.jpg
 
